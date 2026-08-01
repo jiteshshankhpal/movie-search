@@ -3,6 +3,7 @@ function MovieComponent(props) {
         <div className="card">
             <img
                 className="card--img"
+                alt={props.title}
                 src={`https://image.tmdb.org/t/p/w200${props.poster_path}`}
             ></img>
             <div className="card--content">
